@@ -1,0 +1,24 @@
+Package: neaf
+Title: Narrative Evasion Assessment Framework for Korean SF Films
+Version: 2.0.0
+Authors@R: person("Author", "Name", email = "author@example.com",
+  role = c("aut", "cre"))
+Description: G·N·C 루브릭 기반 한국 SF 영화 서사 정량 분석 도구.
+    종합 전복성 지수(S), 단절 지수(AI), 질서 매개변수(psi)를 산출하고
+    시각화하는 파이프라인을 제공한다.
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.0
+Imports:
+    dplyr,
+    tidyr,
+    forcats,
+    ggplot2,
+    ggrepel,
+    cluster,
+    dendextend,
+    showtext
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

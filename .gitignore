@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+output/figures/
+output/tables/
+data/processed/
+renv/
+*.tar.gz
